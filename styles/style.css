@@ -26,7 +26,7 @@
   display: grid;
   gap: 20px;
   margin-block-end: 100px;
-  padding-block: clamp(120px, 117px + 0.75vw, 128px);
+  padding-block: clamp(120px, 117.89px + 0.563vw, 126px);
   font-family: var(--accent-font);
   text-align: center;
   text-transform: uppercase;
@@ -48,13 +48,14 @@
 }
 
 .card__title {
-  padding: 4px 10px;
+  padding: 4px 10px 6px;
   font-size: inherit;
   font-variation-settings: 'wght' var(--heading-weight);
 }
 
 .card__media {
   position: relative;
+  overflow: hidden;
   border-block: 2px solid var(--accent);
 }
 
@@ -68,13 +69,13 @@
 }
 
 .card__image_start { filter: saturate(1.1); }
-.card__image_blank { filter: grayscale(0.85); }
-.card__image_doubt { filter: hue-rotate(305deg) contrast(1.3); }
-.card__image_precision { filter: saturate(2); }
-.card__image_friends { filter: sepia(0.7); }
-.card__image_detour { filter: hue-rotate(105deg); }
-.card__image_rest { filter: brightness(0.6); }
-.card__image_now { filter: hue-rotate(35deg) brightness(1.2); }
+.card__image_blank { filter: grayscale(0.8); }
+.card__image_doubt { filter: saturate(4) contrast(1.3); }
+.card__image_precision { filter: hue-rotate(30deg); }
+.card__image_friends { filter: invert(0.8); }
+.card__image_detour { filter: sepia(0.9); }
+.card__image_rest { filter: blur(10px); }
+.card__image_now { filter: hue-rotate(90deg) contrast(0.7) saturate(1.5); }
 
 .card__label {
   position: absolute;
