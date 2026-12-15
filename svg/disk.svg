@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="disk" viewBox="0 0 16 16">
+    <path fill="currentColor" fill-rule="evenodd" d="M0 0H14V1H15V2H16V16H0ZM1 1V15H2V8H14V15H15V3H14V2H13V1H12V6H3V1ZM4 1V5H8V1ZM10 1V5H11V1ZM3 9V15H13V9ZM4 10H12V11H4ZM4 12H12V13H4Z"/>
+  </symbol>
+</svg>

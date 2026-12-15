@@ -23,6 +23,7 @@ likeButtonArray.forEach((button, index) => {
 
 function toggleIsLiked(heart, button) {
   heart.classList.toggle('is-liked');
+  heart.closest('button').setAttribute('aria-pressed', heart.classList.contains('is-liked'));
   setButtonText(heart, button);
 }
 
