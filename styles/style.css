@@ -68,14 +68,37 @@
   image-rendering: pixelated;
 }
 
-.card__image_start { filter: saturate(1.1); }
-.card__image_blank { filter: grayscale(0.8); }
-.card__image_doubt { filter: saturate(4) contrast(1.3); }
-.card__image_precision { filter: hue-rotate(30deg); }
-.card__image_friends { filter: invert(0.8); }
-.card__image_detour { filter: sepia(0.9); }
-.card__image_rest { filter: blur(10px); }
-.card__image_now { filter: hue-rotate(90deg) contrast(0.7) saturate(1.5); }
+.card__image_start {
+  filter: saturate(1.1);
+}
+
+.card__image_blank {
+  filter: grayscale(0.8);
+}
+
+.card__image_doubt {
+  filter: saturate(4) contrast(1.3);
+}
+
+.card__image_precision {
+  filter: hue-rotate(30deg);
+}
+
+.card__image_friends {
+  filter: invert(0.8);
+}
+
+.card__image_detour {
+  filter: sepia(0.9);
+}
+
+.card__image_rest {
+  filter: blur(10px);
+}
+
+.card__image_now {
+  filter: hue-rotate(90deg) contrast(0.7) saturate(1.5);
+}
 
 .card__label {
   position: absolute;
@@ -213,8 +236,14 @@ button:focus {
 }
 
 @media (width <= 375px) {
-  .card__label { inset-inline-end: 11px; }
-  .save { flex-direction: column; }
+  .card__label {
+    inset-inline-end: 11px;
+  }
+
+  .save {
+    flex-direction: column;
+  }
+
   .save__icon {
     inline-size: 28px;
     block-size: 28px;
